@@ -2,6 +2,10 @@
 
 | type    | name | value | uses |
 |---------|------|-------|------|
+| integer | `domains:id` | ID Generator |
+| string  | `domains:id:HASH` | Get Domain ID by SHA Hash | DOMAIN_ID |
+| hash    | `domains:DOMAIN_ID` | Holds the Domain Informations |
+| set     | `domains:DOMAIN_ID:urls` | Holds all URL_IDs per Domain | URL_ID |
 | set     | `domains:ignore` | Set of domains |
 | set     | `domains:indexed` | Set of domains |
 | integer | `urls:id` | ID Generator |
