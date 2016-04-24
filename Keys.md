@@ -14,6 +14,8 @@
 | set     | `urls:URL_ID:requests` | Set of Request IDs | REQUEST_ID |
 | set     | `urls:URL_ID:responses` | Set of Response IDs | RESPONSE_ID |
 | set     | `urls:URL_ID:generators` | Set of Generator IDs | GENERATOR_ID |
+| integer | `urls:schedule:lock` | Lock the Schedule |
+| string  | `urls:schedule:last` | Last used Schedule Date |
 | integer | `requests:id` | ID Generator |
 | hash    | `requests:REQUEST_ID` | Holds the Request Informations |
 | integer | `responses:id` | ID Generator |
