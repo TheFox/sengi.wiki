@@ -8,6 +8,9 @@
 | set     | `domains:DOMAIN_ID:urls` | Holds all URL_IDs per Domain | URL_ID |
 | set     | `domains:ignore` | Set of domains |
 | set     | `domains:indexed` | Set of domains |
+| integer | `urls:delay` | Delay from configuration | TheFox::Sengi::URL_DELAY |
+| integer | `urls:separatedelay` | Separate Delay from configuration | TheFox::Sengi::URL_SEPARATE_DELAY |
+| integer | `urls:reschedule` | Separate Delay from configuration | TheFox::Sengi::URL_RESCHEDULE |
 | integer | `urls:id` | ID Generator |
 | string  | `urls:id:HASH` | Get URL ID by SHA Hash | URL_ID |
 | hash    | `urls:URL_ID` | Holds the URL Informations |
